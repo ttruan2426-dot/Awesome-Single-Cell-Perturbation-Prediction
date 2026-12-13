@@ -11,10 +11,10 @@ A Survey of AI Virtual Cells
 
 A curated collection of public papers, code, datasets and benchmarks for AI virtual cells.
 
-[![Papers](https://img.shields.io/badge/catalogue-241_records-3E7099?style=flat-square)](#contents)
+[![Papers](https://img.shields.io/badge/catalogue-242_records-3E7099?style=flat-square)](#contents)
 [![OpenReview PDF](https://img.shields.io/badge/OpenReview-PDF-A7372A?style=flat-square)](https://openreview.net/attachment?id=Wj0wOWu9Cj&name=pdf)
 [![Preprints.org Preprint](https://img.shields.io/badge/Preprints.org-Preprint-1677A9?style=flat-square)](https://www.preprints.org/manuscript/202611.0779)
-[![Code](https://img.shields.io/badge/code_links-151_records-43816B?style=flat-square)](#contents)
+[![Code](https://img.shields.io/badge/code_links-152_records-43816B?style=flat-square)](#contents)
 [![Updated](https://img.shields.io/badge/updated-2026--10--22-8C657A?style=flat-square)](docs/COVERAGE.md)
 
 [Browse catalogue](index.html) · [Contribute](CONTRIBUTING.md)
@@ -45,7 +45,7 @@ Methods are listed under their principal task. Computational components are labe
 
 ## Contents
 
-- [1. State representation learning (85)](#state-representation)
+- [1. State representation learning (86)](#state-representation)
 - [2. Perturbation-response prediction (69)](#perturbation-prediction)
 - [3. Intervention discovery and design (9)](#intervention-design)
 - [Experimental assays and data resources (35)](#assays-datasets)
@@ -301,6 +301,10 @@ Cell and gene representations, multimodal alignment, reconstruction and transfer
 
 - **Lingshu-Cell** — `arXiv 2026` `T` `D`. [[paper](https://arxiv.org/abs/2603.25240)]  
   Lingshu-Cell: A generative cellular world model for transcriptome modeling toward virtual cells.
+
+- **SAVE** — `ICLR 2026` `T` `D` `L`. [[paper](https://openreview.net/forum?id=l7QEoK4uDP)] [[code](https://github.com/fdu-wangfeilab/sc-save)]  
+  SAVE: A Generalizable Framework for Multi-Condition Single-Cell Generation with Gene Block Attention.  
+  `RNA` · Related task: [Perturbation-response prediction](#perturbation-prediction)
 
 - **ScDiVa** — `arXiv 2026` `T` `D`. [[paper](https://arxiv.org/abs/2602.03477)]  
   ScDiVa: Masked Discrete Diffusion for Joint Modeling of Single-Cell Identity and Expression.
